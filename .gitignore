@@ -1,0 +1,6 @@
+adult_dataset_clean.csv
+venv_ai_in_practice/
+__pycache__/
+*.py[cod]
+
+.streamlit/secrets.toml
