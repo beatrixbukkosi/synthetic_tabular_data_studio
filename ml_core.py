@@ -3,7 +3,7 @@ import warnings
 import numpy as np
 import pandas as pd
 from sdv.metadata import Metadata
-from sdv.single_table import CTGANSynthesizer, GaussianCopulaSynthesizer
+from sdv.single_table import GaussianCopulaSynthesizer
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, f1_score
 from sklearn.neighbors import NearestNeighbors
@@ -134,6 +134,8 @@ def run_benchmark(
     random_state: int = 42,
 ) -> dict:
     """Run Gaussian Copula and CTGAN synthesis and compute full utility & privacy diagnostics."""
+    from sdv.single_table import CTGANSynthesizer
+
     clean_df = df.dropna().reset_index(drop=True)
     if len(clean_df) < 40:
         raise ValueError("Dataset must contain at least 40 complete rows after dropping missing values.")
