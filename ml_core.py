@@ -167,7 +167,7 @@ def run_benchmark(
     gc_corr = compute_correlation_drift(real_train, gc_syn)
 
     # 2. CTGAN
-    ctgan_model = CTGANSynthesizer(metadata, epochs=ctgan_epochs)
+    ctgan_model = CTGANSynthesizer(metadata, epochs=ctgan_epochs, enable_gpu=False)
     ctgan_model.fit({table_name: real_train})
     ctgan_raw = ctgan_model.sample(num_rows=len(real_train))
     ctgan_syn = ctgan_raw[table_name] if isinstance(ctgan_raw, dict) else ctgan_raw

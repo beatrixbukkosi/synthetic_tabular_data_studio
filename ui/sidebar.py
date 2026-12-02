@@ -70,7 +70,7 @@ def render_sidebar():
             "Sample Size (rows)",
             min_value=min_rows,
             max_value=max_rows,
-            value=min(1000, max_rows),
+            value=min(500, max_rows),
             step=50 if max_rows < 500 else 100,
             help="70% is used to fit the synthesizers. The remaining 30% is held out as the real test set.",
         )
@@ -78,7 +78,7 @@ def render_sidebar():
             "CTGAN Training Epochs",
             min_value=20,
             max_value=200,
-            value=50,
+            value=20,
             step=10,
             help="More epochs improve CTGAN convergence at the cost of longer CPU runtime.",
         )

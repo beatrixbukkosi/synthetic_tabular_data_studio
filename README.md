@@ -1,5 +1,11 @@
 # Synthetic tabular data studio
 
+## Live Application
+
+https://synthetic-tabular-data-studio.streamlit.app/
+
+**The app defaults to a sample size of 500 rows and 20 CTGAN epochs to reduce the risk of exceeding Streamlit Community Cloud’s available resources. Larger settings can be selected, but they may cause the hosted app to stop during training. For larger experiments, run the app locally.**
+
 ## What is this application about?
 
 This application learns patterns from a tabular dataset and generates new, artificial rows that resemble it statistically. Synthetic data may be useful for experimentation and development, but this application does not guarantee that records cannot be memorized or that the generated data is safe to share. By default, it uses the UCI Adult dataset but you can also upload your own CSV file.
