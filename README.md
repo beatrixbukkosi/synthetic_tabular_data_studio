@@ -31,7 +31,7 @@ For a custom CSV, the app drops rows with missing values. It suggests target col
 ### Experiment parameters
 
 * **Sample Size:** number of cleaned dataset rows selected for an experiment. The app uses 70% for training and 30% for testing.
-* **CTGAN Training Epochs:** number of CTGAN training passes. The UI allows 20–200 epochs and defaults to 50.
+* **CTGAN Training Epochs:** number of CTGAN training passes. The UI allows 20–200 epochs and defaults to 20.
 * **Target Column:** the label predicted by the Random Forest. For the built-in dataset this is `income`.
 
 ## Metrics and interpretation
